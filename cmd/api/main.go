@@ -2,9 +2,11 @@ package main
 
 import (
 	"fmt"
-	"log"
+	//Networking Dependencies	
+	"log"			
 	"net/http"
 
+	//Internal Dependencies	
 	"github.com/Moeed-ul-Hassan/EcomAPI/config"
 	"github.com/Moeed-ul-Hassan/EcomAPI/internal/router"
 )
@@ -24,4 +26,7 @@ func main() {
 	if err != nil {
 		log.Fatal("Server failed to start:", err)
 	}
+}
+func dbconnect() {
+	
 }
